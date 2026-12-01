@@ -6,6 +6,8 @@
 
 <!-- /BADGES -->
 
+> [!IMPORTANT]
+> 🚀 **Util is transitioning from "@webqit/util" to "@convergentmachines/util".**
 
 Natural resources (utilities) used accross WebNative modules.
 
